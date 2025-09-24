@@ -1,0 +1,4 @@
+repository "CardGame1@tj_yang657850144@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
