@@ -12,7 +12,7 @@ public class DeckDebugger : MonoBehaviour {
     string display = "当前卡池包含:\n";
 
     foreach (CardData card in gameManager.cardLibrary) {
-      display += $"-卡牌名:({card.cardName}) (ATK {card.attack} / HP {card.health})\n";
+      display += $"{card.cardName}: (ATK {card.attack} / HP {card.health})\n";
     }
 
     deckText.text = display;

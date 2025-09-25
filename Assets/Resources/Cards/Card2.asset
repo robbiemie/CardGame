@@ -15,4 +15,4 @@ MonoBehaviour:
   cardName: "\u4E2D\u7EA7\u5361"
   attack: 2
   health: 2
-  artwork: {fileID: 21300000, guid: 0fcd549fbfaf54a8da8a02a80678a279, type: 3}
+  artwork: {fileID: 21300000, guid: a3e638ed3b9dd46f8b3b5eed05350756, type: 3}
